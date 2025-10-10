@@ -78,6 +78,10 @@ app.use("/meetings", meetingRoutes);
 // app.get("*", (req, res) => {
 //     res.render("notFound");
 // })
+app.get("/live", (req, res) => {
+  res.send("Server is live!");
+});
+
 
 const server = app.listen(5000, () => console.log(`server running on port ${PORT}`  ));
 
