@@ -6,7 +6,7 @@ dotenv.config();
 
 const connectDB = async () => {
     try {
-        await mongoose.connect('mongodb://localhost:27017/mentors', {
+        await mongoose.connect('mongodb+srv://certificate1601_db_user:jP7kIF011VPqoysg@mentors.x0k0ybj.mongodb.net/mentors', {
             useNewUrlParser: true,
             useUnifiedTopology: true,
             autoIndex: false, 
