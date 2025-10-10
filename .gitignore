@@ -1,2 +1,5 @@
-/server/.env
-/.VSCodeCounter
+/node_modules
+.env
+/tests
+/logs
+/tmp
