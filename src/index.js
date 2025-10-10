@@ -20,7 +20,7 @@ const app = express();
 const PORT = process.env.PORT || 5000;
 
 // Allows cross-origin requests
-app.use(cors({ origin: "http://localhost:3000" }));
+app.use(cors());
 
 // Parse JSON bodies (as sent by API clients)
 app.use(express.json());
